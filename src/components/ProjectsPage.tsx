@@ -13,7 +13,7 @@ export default function ProjectsPage() {
   return (
     <main className="about">
       <nav className="crumbs" aria-label="Breadcrumb">
-        <a href="#/">{profile.name}</a>
+        <a href="/">{profile.name}</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">Projects</span>
       </nav>
@@ -69,7 +69,7 @@ export default function ProjectsPage() {
 
       <div className="btns xp-cta">
         <a className="pill main" href="#contact">Start a project</a>
-        <a className="pill" href="#/experience">See experience</a>
+        <a className="pill" href="/experience">See experience</a>
       </div>
     </main>
   );

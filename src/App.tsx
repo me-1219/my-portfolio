@@ -15,6 +15,7 @@ import ProjectsPage from "./components/ProjectsPage";
 import SoundButton from "./components/SoundButton";
 import Work from "./components/Work";
 import { usePage } from "./hooks/usePage";
+import { useSeo } from "./hooks/useSeo";
 import { useSound } from "./hooks/useSound";
 import { useTheme } from "./hooks/useTheme";
 
@@ -22,6 +23,7 @@ export default function App() {
   const { theme, toggle } = useTheme();
   const sound = useSound();
   const page = usePage();
+  useSeo(page);
   const [cvOpen, setCvOpen] = useState(false);
 
   // Keep the newest paper function in a ref, so openCv and closeCv stay stable

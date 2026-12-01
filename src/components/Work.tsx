@@ -5,11 +5,11 @@ export default function Work() {
     <section id="work">
       <div className="shead">
         <p>Projects</p>
-        <a href="#/projects">More →</a>
+        <a href="/projects">More →</a>
       </div>
       <ul className="list">
         {projects.slice(0, 4).map((p) => {
-          const href = p.live ?? "#/projects";
+          const href = p.live ?? "/projects";
           const external = href.startsWith("http");
           return (
             <li key={p.title}>

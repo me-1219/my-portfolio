@@ -39,8 +39,8 @@ export default function Hero({ onCv }: Props) {
     {profile.site}
   </a>      </p>
       <div className="btns">
-        <a className="pill main" href="#/contact">Say hello</a>
-        <a className="pill" href="#/projects">See work</a>
+        <a className="pill main" href="/contact">Say hello</a>
+        <a className="pill" href="/projects">See work</a>
       </div>
     </section>
   );

@@ -5,12 +5,12 @@ export default function Experience() {
     <section id="experience">
       <div className="shead">
         <p>Experience</p>
-        <a href="#/experience">More →</a>
+        <a href="/experience">More →</a>
       </div>
       <ul className="list">
         {experience.map((e) => (
           <li key={`${e.org}-${e.period}`}>
-            <a href="#/experience">
+            <a href="/experience">
               <span className="l-name">{e.org}</span>
               <span className="l-meta">{e.period}</span>
             </a>

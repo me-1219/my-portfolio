@@ -21,7 +21,7 @@ export default function Contact() {
           <b>Have a project in mind?</b>
           <p>Send me a message — it lands straight in my inbox.</p>
         </div>
-        <a className="pill main" href="#/contact">Write →</a>
+        <a className="pill main" href="/contact">Write →</a>
       </div>
 
       <footer>© {new Date().getFullYear()} {profile.name}</footer>

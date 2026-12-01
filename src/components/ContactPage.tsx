@@ -32,7 +32,7 @@ export default function ContactPage() {
   return (
     <main className="about">
       <nav className="crumbs" aria-label="Breadcrumb">
-        <a href="#/">{profile.name}</a>
+        <a href="/">{profile.name}</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">Contact</span>
       </nav>
