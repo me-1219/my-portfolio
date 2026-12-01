@@ -121,17 +121,15 @@ function CvPreview({ decorative = false }: Props) {
             </Section>
 
             <Section title="Languages">
-              <dl className="p-else">
-                {cv.languages.map(({ k, v, href }) => (
-                  <div key={k}>
-                    <dt>{k}</dt>
-                    <dd>
-                      <Val href={href} plain={decorative}>{v}</Val>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </Section>
+          <dl className="p-else">
+            {cv.languages.map(({ k, v }) => (
+              <div key={k}>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </Section>
           </aside>
         </div>
 

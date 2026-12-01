@@ -1,5 +1,5 @@
 
-import { about, cv, profile } from "../data";
+import { about, profile } from "../data";
 import Reactions from "./Reactions";
 
 export default function AboutPage() {
