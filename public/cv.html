@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<!-- saved from url=(0028)http://localhost:5173/?print -->
+<html lang="en" data-theme="dark" class="print-mode"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./cv_files/client"></script>
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Portfolio of a full stack developer and designer.">
+    <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;%F0%9F%92%A1&lt;/text&gt;&lt;/svg&gt;">
+    <title>Your Name – Full Stack Developer &amp; Designer</title>
+  <style type="text/css" data-vite-dev-id="C:/Users/USER/Music/bulb-portfolio (1)/portfolio/src/index.css">@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+/* ===== tokens ===== */
+:root {
+  --bg: #0b0b0c;
+  --fg: #f2f2f3;
+  --mut: #9a9aa3;
+  --line: rgba(255, 255, 255, 0.12);
+  --card: #151518;
+  --bulb: #3a3a40;
+  --glow: rgba(255, 196, 0, 0);
+  --accent: #8b7dff;
+  color-scheme: dark;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+:root[data-theme="light"] {
+  --bg: #fafafa;
+  --fg: #16161a;
+  --mut: #5d5d66;
+  --line: rgba(0, 0, 0, 0.12);
+  --card: #ffffff;
+  --bulb: #e6edff;
+  --glow: rgba(110, 130, 255, 0.55);
+  --accent: #4f46e5;
+  color-scheme: light;
+}
+
+/* ===== base ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0;
+  background: radial-gradient(900px 400px at 50% -10%, color-mix(in srgb, var(--accent) 10%, transparent), transparent), var(--bg);
+  color: var(--fg);
+  font-family: Inter, system-ui, sans-serif;
+  line-height: 1.6;
+  transition: background 0.5s, color 0.5s;
+  padding-bottom: 110px;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+button { all: unset; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
+
+main { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+main > section { padding: 72px 0 8px; }
+.label { color: var(--mut); font-size: 0.9rem; font-weight: 500; margin: 0 0 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.label.spaced { margin-top: 44px; }
+#contact footer { color: var(--mut); font-size: 0.85rem; padding: 56px 0 0; text-align: center; }
+
+/* ===== sound button + bulb ===== */
+.snd {
+  position: fixed; top: calc(16px + env(safe-area-inset-top, 0px)); left: 16px;
+  width: 44px; height: 44px; display: grid; place-items: center;
+  border: 1px solid var(--line); border-radius: 50%; background: var(--card); z-index: 5;
+  transition: background 0.5s;
+}
+.snd svg { width: 20px; height: 20px; }
+.lamp {
+  position: fixed; top: env(safe-area-inset-top, 0px); right: 28px; z-index: 5;
+  display: flex; flex-direction: column; align-items: center;
+}
+.lamp .cord { width: 2px; height: 48px; background: var(--mut); }
+.lamp svg { width: 54px; height: 96px; overflow: visible; filter: drop-shadow(0 0 28px var(--glow)); transition: filter 0.5s; }
+.lamp .glass { fill: var(--bulb); transition: fill 0.5s; }
+.lamp .socket { fill: var(--mut); }
+.pull { transition: transform 0.15s; }
+.lamp:active .pull { transform: translateY(10px); }
+
+/* ===== hero ===== */
+.hero { padding-top: 110px; position: relative; }
+.avatar {
+  width: 128px; height: 128px; border-radius: 50%;
+  margin-top: -64px; margin-bottom: 16px;
+  object-fit: cover; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--accent), #2dd4bf);
+  font-size: 2.4rem; font-weight: 700; color: #fff;
+  border: 3px solid var(--card);
+  box-shadow: 0 0 0 1px var(--line), 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+h1 { font-size: clamp(2.2rem, 7vw, 3.2rem); letter-spacing: -0.03em; margin: 22px 0 4px; line-height: 1.1; }
+.role { color: var(--mut); margin: 0 0 18px; font-size: 1.1rem; }
+.bio { font-size: 1.15rem; max-width: 34em; margin: 0 0 16px; }
+.meta { color: var(--mut); display: flex; gap: 20px; flex-wrap: wrap; margin: 0 0 28px; font-size: 0.95rem; }
+.btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.pill { padding: 14px 26px; border-radius: 999px; font-weight: 600; border: 1px solid var(--line); transition: transform 0.15s, background 0.3s; }
+.pill:hover { transform: translateY(-2px); }
+.pill.main { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+/* ===== cards ===== */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; transition: transform 0.2s, background 0.5s; }
+a.card:hover { transform: translateY(-4px); }
+.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0; color: var(--mut); font-size: 0.95rem; }
+.num { color: var(--accent); font-weight: 700; font-size: 0.85rem; margin-bottom: 10px; display: block; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; }
+.tags span { font-size: 0.75rem; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; color: var(--mut); }
+.chips { display: flex; gap: 10px; flex-wrap: wrap; }
+.chips span { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 8px 16px; font-size: 0.95rem; }
+
+/* ===== dock ===== */
+.dock {
+  position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
+  display: flex; align-items: center; gap: 2px; padding: 6px; border-radius: 999px;
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  backdrop-filter: blur(14px); border: 1px solid var(--line); z-index: 6; transition: background 0.5s;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+.dock a, .dock button {
+  position: relative; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center;
+  color: var(--mut); transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.dock a:hover, .dock button:hover { color: var(--fg); background: color-mix(in srgb, var(--fg) 8%, transparent); transform: translateY(-3px); }
+.dock svg { width: 22px; height: 22px; }
+.dock .mono { width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), #8b7dff); color: #fff; font-weight: 700; font-size: 0.8rem; }
+.dock .dot { position: absolute; bottom: 3px; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); opacity: 0; transition: opacity 0.2s; }
+.dock a.on { color: var(--fg); }
+.dock a.on .dot { opacity: 1; }
+.dock .sep { width: 1px; height: 26px; background: var(--line); margin: 0 6px; }
+.dock [data-tip]::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(4px);
+  background: var(--fg); color: var(--bg); font-size: 0.75rem; font-weight: 600; padding: 4px 10px; border-radius: 8px;
+  white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s;
+}
+.dock [data-tip]:hover::after, .dock [data-tip]:focus-visible::after { opacity: 1; transform: translateX(-50%); }
+
+/* ===== CV button (hero, right) ===== */
+.cvbtn { position: absolute; top: 70px; right: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--mut); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.04em; }
+.cvbtn-circle { width: 96px; height: 96px; border-radius: 50%; display: grid; place-items: center; color: var(--fg); background: var(--card); border: 1px solid var(--line); box-shadow: 0 0 0 8px color-mix(in srgb, var(--fg) 5%, transparent), 0 10px 24px rgba(0, 0, 0, 0.18); transition: transform 0.2s; }
+.cvbtn:hover .cvbtn-circle { transform: translateY(-4px) scale(1.04); }
+.cvbtn svg { width: 30px; height: 30px; }
+@media (max-width: 640px) {
+  .cvbtn { position: static; flex-direction: row; margin: 0 0 16px; }
+  .cvbtn-circle { width: 52px; height: 52px; box-shadow: none; }
+  .cvbtn svg { width: 22px; height: 22px; }
+}
+
+/* ===== CV peeking in from the left ===== */
+.peek { position: fixed; left: -92px; top: 34%; width: 190px; transform: rotate(-6deg); z-index: 4; transition: left 0.3s, transform 0.3s; filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.3)); }
+.peek:hover { left: -56px; transform: rotate(-3deg); }
+.peek-badge { position: absolute; top: 8%; right: 10%; background: var(--accent); color: #fff; font-weight: 700; font-size: 0.75rem; padding: 4px 10px; border-radius: 8px; }
+@media (max-width: 900px) { .peek { display: none; } }
+
+/* ===== resume paper (always white, same in dark and light) ===== */
+/* outer element defines the container that every cqw unit measures against */
+.paper { --pa: #4f46e5; container-type: inline-size; position: relative; width: 100%; background: #fff; }
+
+/* inner element holds all sizing, so 1cqw = 1% of the paper width */
+.paper-in {
+  position: relative; display: flex; flex-direction: column;
+  min-height: 141.4cqw;                      /* A4 ratio, grows if content is longer */
+  padding: 7cqw 7cqw 5cqw 8.5cqw;
+  font-size: 1.95cqw; line-height: 1.55; color: #16161a; text-align: left;
+  background: radial-gradient(60cqw 40cqw at 100% 0, rgba(124, 108, 255, 0.15), transparent);
+}
+.paper-in::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 1.1cqw; background: linear-gradient(180deg, #4f46e5, #8b7dff); }
+.paper h2, .paper h3, .paper p { margin: 0; }
+.paper p { color: #4a4a52; }
+.paper b { color: #16161a; font-weight: 600; }
+.paper i { font-family: Georgia, "Times New Roman", serif; font-style: italic; color: var(--pa); }
+
+/* header */
+.p-head { display: flex; align-items: center; gap: 3.4cqw; padding-bottom: 4cqw; border-bottom: 1px solid #ececf0; }
+.p-avatar { width: 13cqw; height: 13cqw; flex: none; border-radius: 50%; object-fit: cover; display: grid; place-items: center; background: linear-gradient(135deg, var(--pa), #2dd4bf); color: #fff; font-weight: 700; font-size: 3.8cqw; box-shadow: 0 0 0 0.5cqw #fff, 0 0 0 0.8cqw #cfcaf7; }
+.p-id { flex: 1; min-width: 0; }
+.p-name { font-size: 5cqw; line-height: 1.1; letter-spacing: -0.025em; }
+.p-role { margin-top: 0.8cqw !important; font-size: 2.1cqw; color: #3d3d45 !important; }
+.p-sub { margin-top: 0.6cqw !important; font-size: 1.6cqw; color: #8a8a93 !important; }
+.p-contact { margin: 0; display: grid; gap: 0.7cqw; font-size: 1.55cqw; }
+.p-crow { display: grid; grid-template-columns: 9cqw auto; gap: 2cqw; align-items: baseline; }
+.p-crow dt { font-size: 1.15cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #a0a0a8; }
+.p-crow dd { margin: 0; color: #16161a; }
+
+.p-sum { margin-top: 4cqw !important; font-size: 2.05cqw; line-height: 1.6; color: #3d3d45 !important; }
+
+/* layout */
+.p-cols { display: grid; grid-template-columns: 1.9fr 1fr; gap: 6cqw; margin: 4.4cqw 0 6cqw; }
+
+/* section title with a line to the edge */
+.p-sec h3 { display: flex; align-items: center; gap: 2cqw; margin-bottom: 2.6cqw; font-size: 1.35cqw; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pa); }
+.p-sec h3::after { content: ""; flex: 1; height: 1px; background: #e6e6ec; }
+.p-sec + .p-sec { margin-top: 4.4cqw; }
+
+/* experience + projects */
+.p-item { margin-bottom: 3cqw; }
+.p-row { display: flex; justify-content: space-between; align-items: baseline; gap: 3cqw; }
+.p-role2 { margin-left: 0.8cqw; color: #6b6b73; }
+.p-when { color: #8a8a93; font-size: 1.6cqw; white-space: nowrap; }
+.p-proj { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4cqw; }
+.p-proj .p-item { margin-bottom: 3.2cqw; }
+.p-proj .p-when { margin-left: 0.6cqw; }
+.p-tags { display: block; margin-top: 0.8cqw; font-size: 1.45cqw; color: var(--pa); }
+
+/* side column */
+.p-list { list-style: none; margin: 0; padding: 0; }
+.p-list li { padding: 1.1cqw 0; border-bottom: 1px solid #f0f0f4; color: #3d3d45; }
+.p-list li:last-child { border-bottom: 0; }
+.p-list.dots li { position: relative; padding-left: 3.2cqw; border: 0; }
+.p-list.dots li::before { content: ""; position: absolute; left: 0; top: 2cqw; width: 1.2cqw; height: 1.2cqw; border-radius: 50%; background: var(--pa); }
+.p-chips { display: flex; flex-wrap: wrap; gap: 1.1cqw; }
+.p-chips span { border: 1px solid #dcdce2; border-radius: 999px; padding: 0.5cqw 1.7cqw; font-size: 1.5cqw; color: #4a4a52; background: #fff; }
+.p-else { margin: 0; }
+.p-else div { display: flex; justify-content: space-between; gap: 2cqw; padding: 1cqw 0; border-bottom: 1px solid #f0f0f4; font-size: 1.5cqw; }
+.p-else div:last-child { border-bottom: 0; }
+.p-else dt { color: #a0a0a8; }
+.p-else dd { margin: 0; color: #16161a; text-align: right; }
+
+/* footer pinned to the bottom of the page */
+.p-foot { margin-top: auto; padding-top: 3cqw; border-top: 1px solid #ececf0; display: flex; justify-content: space-between; gap: 3cqw; font-size: 1.4cqw; color: #8a8a93; }
+.p-foot i { font-size: 1.1em; }
+
+/* the small tilted page on the left edge: fixed shape, clipped on purpose */
+.peek .paper { aspect-ratio: 1 / 1.414; overflow: hidden; }
+.peek .paper-in { position: absolute; inset: 0; min-height: 0; }
+
+/* ===== CV drawer ===== */
+.scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45); backdrop-filter: blur(2px); opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0s 0.3s; z-index: 20; }
+.scrim.open { opacity: 1; visibility: visible; transition-delay: 0s; }
+
+.drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 21;
+  width: min(100vw, max(56vw, 600px));
+  background-color: var(--bg);
+  background-image: radial-gradient(color-mix(in srgb, var(--fg) 9%, transparent) 1px, transparent 1px);
+  background-size: 16px 16px;
+  padding: calc(32px + env(safe-area-inset-top, 0px)) 40px calc(32px + env(safe-area-inset-bottom, 0px));
+  overflow-y: auto;
+  transform: translateX(100%); visibility: hidden;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s 0.4s;
+  box-shadow: -20px 0 60px rgba(0, 0, 0, 0.25);
+}
+.drawer.open { transform: none; visibility: visible; transition-delay: 0s; }
+
+.drawer-close { position: absolute; top: calc(18px + env(safe-area-inset-top, 0px)); right: 22px; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--fg); color: var(--bg); transition: transform 0.2s; z-index: 3; }
+.drawer-close:hover { transform: rotate(90deg); }
+.drawer-close svg { width: 22px; height: 22px; }
+.drawer-eyebrow { margin: 0 0 6px; color: var(--accent); font-weight: 600; font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.drawer > h2 { margin: 0 0 28px; font-size: clamp(1.9rem, 4vw, 2.5rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; }
+.drawer > h2 em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; font-size: 1.1em; color: var(--accent); }
+
+/* clipboard clip + sheet */
+.sheet { width: min(100%, 760px); margin: 0 auto; }
+.clip {
+  position: relative; z-index: 2; height: 18px; border-radius: 999px;
+  background: linear-gradient(180deg, #8b7dff 0%, #4f46e5 55%, #3b32c4 100%);
+  box-shadow: 0 8px 16px rgba(79, 70, 229, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+.clip i { position: absolute; left: 4%; right: 4%; top: 6px; height: 5px; border-radius: 5px; background: #1b1b3a; opacity: 0.85; }
+.drawer-page { width: min(94%, 680px); min-width: 300px; margin: -6px auto 0; box-shadow: 0 24px 50px rgba(0, 0, 0, 0.28); }
+
+/* buttons */
+.drawer-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 32px; padding-bottom: 24px; }
+.drawer-actions .pill { display: inline-flex; align-items: center; gap: 10px; font-size: 1.05rem; padding: 16px 30px; }
+.drawer-actions .pill:not(.main) { background: var(--card); color: var(--fg); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); }
+.drawer-actions svg { width: 20px; height: 20px; }
+@media (max-width: 640px) { .drawer { padding-left: 20px; padding-right: 20px; } }
+
+/* ===== reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ===== print / PDF export (?print) ===== */
+@page { size: A4; margin: 0; }
+
+.print-mode body { background: #e5e5ea; padding: 24px 0; }
+.print-page { width: 210mm; margin: 0 auto; background: #fff; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2); }
+.print-mode .paper-in { min-height: 140.6cqw; } /* just under A4, avoids a blank 2nd page */
+
+@media print {
+  .print-mode body { background: #fff; padding: 0; }
+  .print-page { box-shadow: none; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style></head>
+  <body>
+    <div id="root"><div class="print-page"><article class="paper" aria-label="Resume preview"><div class="paper-in"><header class="p-head"><img class="p-avatar" src="./cv_files/mebit.jpg" alt=""><div class="p-id"><h2 class="p-name">Mebit Melak</h2><p class="p-role">Full Stack Developer · </p><p class="p-sub"> <i></i></p></div><dl class="p-contact"><div class="p-crow"><dt>Email</dt><dd><a class="p-link" href="mailto:melakmebit75@gmail.com">melakmebit75@gmail.com</a></dd></div><div class="p-crow"><dt>Web</dt><dd><a class="p-link" href="https://mebit-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">my portfolio</a></dd></div><div class="p-crow"><dt>GitHub</dt><dd><a class="p-link" href="https://github.com/me-12" target="_blank" rel="noopener noreferrer">github.com/me-12</a></dd></div><div class="p-crow"><dt>LinkedIn</dt><dd><a class="p-link" href="https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/" target="_blank" rel="noopener noreferrer">linkedin.com/in/mebit-melak</a></dd></div><div class="p-crow"><dt>Based in</dt><dd>Adis Ababa, Ethiopia</dd></div></dl></header><p class="p-sum">Developer and designer. I build premium websites, mobile apps and software, and deploy them on VPS servers. Self-taught, obsessed with details, performance and things that just work.</p><div class="p-cols"><div class="p-main"><section class="p-sec"><h3>Experience</h3><div class="p-item"><div class="p-row"><span><b>Freelance / Independent</b> <span class="p-role2">Full-Stack Software Developer</span></span><span class="p-when">2025 – Present</span></div><p>Developing real-world e-commerce platforms and web applications for clients and independent projects. Building responsive interfaces, REST APIs, database integrations, and deploying practical software solutions. Also contributing to volunteer-based technology projects.</p></div><div class="p-item"><div class="p-row"><span><b>Center for Digital Health Implementation Science (CDHIS)</b> <span class="p-role2">Software Development Intern</span></span><span class="p-when">Jun 2024 – Sep 2024</span></div><p>Contributed to healthcare management system development using Django and React. Worked on frontend components, backend APIs, database integration, and application functionality.</p></div></section><section class="p-sec"><h3>Selected projects</h3><div class="p-proj"><div class="p-item"><div><b>Ethiopian Research Analytics Platform</b> <span class="p-when">may 2025-present</span></div><p>A research analytics platform for exploring Ethiopian universities, researchers, academic publications, and institutional research performance.</p><span class="p-tags">Django · React · PostgreSQL · OpenAlex · Docker</span></div><div class="p-item"><div><b>Misgie LCD Store</b> <span class="p-when">2026</span></div><p>An e-commerce platform connecting phone Accessory LCD suppliers, retailers, and customers with product browsing, shopping carts, orders, and inventory management.</p><span class="p-tags">Node.js · Express.js · MongoDB · TypeScript · Tailwind CSS</span></div><div class="p-item"><div><b>Mulie Shoes</b> <span class="p-when">2025</span></div><p>A responsive shoe e-commerce website featuring product browsing and an interactive shopping experience.</p><span class="p-tags">React · TypeScript · Tailwind CSS · Vercel</span></div><div class="p-item"><div><b>CDHIS Healthcare Management System</b> <span class="p-when">2024</span></div><p>Contributed to developing a healthcare management system during a software development internship.</p><span class="p-tags">Django · React · REST API · PostgreSQL</span></div></div></section></div><aside class="p-side"><section class="p-sec"><h3>Services</h3><ul class="p-list"><li>Websites</li><li>Mobile apps</li><li>VPS deployment</li><li>Logos &amp; identity</li><li>Video editing</li></ul></section><section class="p-sec"><h3>Skills</h3><div class="p-chips"><span>UI/UX</span><span>Web Development</span><span>Android</span><span>iOS</span><span>SEO</span><span>Automation</span><span>React</span><span>Python</span><span>Cloud</span></div></section><section class="p-sec"><h3>Education</h3><ul class="p-list dots"><li>Haramaya University</li><li>computer science</li><li>BSc, 2025</li></ul></section><section class="p-sec"><h3>Elsewhere</h3><dl class="p-else"><div><dt>YouTube</dt><dd><a class="p-link" href="https://www.youtube.com/@mebitmelak" target="_blank" rel="noopener noreferrer">@yourchannel</a></dd></div><div><dt>GitHub</dt><dd><a class="p-link" href="https://github.com/yourname" target="_blank" rel="noopener noreferrer">yourname</a></dd></div><div><dt>Studio</dt><dd><a class="p-link" href="https://yoursite.dev/" target="_blank" rel="noopener noreferrer">yoursite.dev</a></dd></div></dl></section></aside></div><footer class="p-foot"><span>Mebit Melak · <i></i></span><span><a class="p-link" href="https://yoursite.dev/" target="_blank" rel="noopener noreferrer">yoursite.dev</a> · <a class="p-link" href="mailto:melakmebit75@gmail.com">melakmebit75@gmail.com</a></span></footer></div></article></div></div>
+    <script type="module" src="./cv_files/main.tsx"></script>
+  
+
+</body></html>

@@ -1,0 +1,241 @@
+// Edit this file to make the portfolio yours.
+
+/* ---------- types ---------- */
+export type Project = {
+  title: string;
+  year: string;
+  role: string;
+  description: string;
+  tags: string[];
+  live?: string;
+  code?: string;
+};
+
+export type Experience = {
+  org: string;
+  role: string;
+  period: string;
+  place?: string;
+  current?: boolean;
+  text: string;
+  points: string[];
+  tags: string[];
+};
+
+/* ---------- profile ---------- */
+export const profile = {
+  name: "Mebit Melak",
+  initials: "MM",
+  photo: "/mebit.jpg", // file must be in /public. Set to "" to show initials instead.
+  role: "Full Stack Developer · Web & Mobile Apps",
+  bio: "I build websites and mobile apps, and deploy them on VPS servers.",
+  location: "Addis Ababa, Ethiopia",
+  site: "mebit-portfolio.vercel.app",
+  href: "https://mebit-portfolio.vercel.app",
+  email: "melakmebit75@gmail.com",
+};
+
+export const socials = [
+  { label: "GitHub", href: "https://github.com/me-1219" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/" },
+];
+
+export type Channel = { k: string; v: string; href?: string; copy?: boolean };
+
+export const contactPage: {
+  available: boolean;
+  status: string;
+  reply: string;
+  channels: Channel[];
+} = {
+  available: true,
+  status: "Available for freelance work and full-time roles.",
+  reply: "I usually reply within 24 hours.",
+  channels: [
+    { k: "Email", v: profile.email, href: `mailto:${profile.email}`, copy: true },
+    { k: "LinkedIn", v: "mebit-melak", href: "https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/" },
+    { k: "GitHub", v: "me-1219", href: "https://github.com/me-1219/" },
+    {k: "phone", v: "+251 97 392 1904", href: "tel:+251973921904", copy: true},
+    { k: "Location", v: "Addis Ababa, Ethiopia" },
+  ],
+};
+
+/* ---------- about page ---------- */
+export const about = {
+  line: "Full-Stack Software Developer · Addis Ababa, Ethiopia",
+  path: [
+    "BSc in Computer Science · Haramaya University (2022 – 2025)",
+    "Software Development Intern · CDHIS (Jun 2024 – Sep 2024)",
+    "Freelance & Independent Software Developer · 2025 – Present",
+  ],
+  reactions: [
+    { emoji: "❤️", label: "Love", count: 4 },
+    { emoji: "🔥", label: "Fire", count: 4 },
+    { emoji: "✨", label: "Sparkles", count: 2 },
+    { emoji: "😊", label: "Smile", count: 2 },
+    { emoji: "😮", label: "Wow", count: 2 },
+    { emoji: "👏", label: "Clap", count: 2 },
+  ],
+};
+
+/* ---------- experience page ---------- */
+export const experience: Experience[] = [
+  {
+    org: "Freelance & Independent Projects",
+    role: "Full-Stack Software Developer",
+    period: "2025 – Present",
+    place: "Addis Ababa, Ethiopia",
+    current: true,
+    text: "Developing real-world e-commerce platforms and web applications for clients and independent projects, while contributing to volunteer-based technology work.",
+    points: [
+      "Developed e-commerce platforms and responsive web applications.",
+      "Built REST APIs, database integrations, and full-stack features.",
+      "Worked on client projects, independent products, and volunteer technology initiatives.",
+      "Deployed and maintained web applications using VPS servers and cloud infrastructure.",
+    ],
+    tags: ["React", "JavaScript", "Python", "Django", "Node.js", "Express.js", "MongoDB", "PostgreSQL"],
+  },
+  {
+    org: "Center for Digital Health Implementation Science (CDHIS)",
+    role: "Software Development Intern",
+    period: "Jun 2024 – Sep 2024",
+    place: "Ethiopia",
+    text: "Participated in developing web-based healthcare management solutions using Django and React.",
+    points: [
+      "Developed frontend components using React.",
+      "Worked on backend functionality and REST API integration using Django.",
+      "Contributed to database operations and application development.",
+      "Collaborated with the development team during the internship.",
+    ],
+    tags: ["Python", "Django", "React", "REST API", "PostgreSQL"],
+  },
+];
+
+/* ---------- home page ---------- */
+export const services = [
+  { title: "Websites", text: "Fast, responsive sites and stores, from design to launch." },
+  { title: "E-commerce", text: "Product catalogs, carts, orders and inventory." },
+  { title: "Backend & APIs", text: "REST APIs and databases with Node.js and Django." },
+  { title: "Mobile apps", text: "Android and iOS apps for real users." },
+  { title: "VPS deployment", text: "Server setup, deployment and ongoing maintenance." },
+];
+
+export const tools = ["React", "TypeScript", "Tailwind", "Node.js", "Django", "Python", "PostgreSQL", "MongoDB"];
+
+/* ---------- projects (home preview + projects page) ---------- */
+export const projects: Project[] = [
+  {
+    title: "Ethiopian Research Analytics Platform",
+    year: "2026",
+    role: "Full stack",
+    description:
+      "A research analytics platform providing insights into Ethiopian universities, researchers, academic publications, and institutional research performance.",
+    tags: ["Python", "Django REST", "React", "PostgreSQL", "OpenAlex"],
+    live: "http://81.208.170.152",
+  },
+  {
+    title: "Misgie LCD Store",
+    year: "2026",
+    role: "Full stack",
+    description:
+      "An e-commerce platform for phone LCD suppliers and customers, featuring product catalogs, shopping carts, orders, and inventory management.",
+    tags: ["Node.js", "Express.js", "MongoDB", "E-commerce"],
+    live: "https://msglcd.com",
+  },
+  {
+    title: "Mulie Shoes",
+    year: "2025",
+    role: "Frontend",
+    description:
+      "A responsive shoe e-commerce website designed to showcase footwear products and provide a smooth shopping experience.",
+    tags: ["React", "TypeScript", "Tailwind CSS"],
+    live: "https://mulie-shoes.vercel.app/",
+  },
+  {
+    title: "Task Management System",
+    year: "2025",
+    role: "Frontend",
+    description:
+      "A web application for organizing tasks, managing activities, and tracking work progress.",
+    tags: ["React", "JavaScript", "Tailwind CSS"],
+    live: "https://task-management-seven-red.vercel.app/",
+  },
+];
+
+export const cv = {
+  file: "/cv.pdf",
+  alias: "",
+  tagline: "Open to freelance and full-time roles · Addis Ababa",
+  summary:
+    "Full-stack developer (BSc Computer Science) building e-commerce platforms and web apps with React, Node.js and Django, and deploying them on my own VPS servers. Experience across client work, a healthcare-software internship and independent products.",
+  contact: [
+    { k: "Email", v: "melakmebit75@gmail.com", href: "mailto:melakmebit75@gmail.com" },
+    { k: "Web", v: "mebit-portfolio.vercel.app", href: "https://mebit-portfolio.vercel.app/" },
+    { k: "GitHub", v: "github.com/me-1219", href: "https://github.com/me-1219/" },
+    { k: "LinkedIn", v: "linkedin.com/in/mebit-melak", href: "https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/" },
+    { k: "Based in", v: "Addis Ababa, Ethiopia" },
+    // { k: "Phone", v: "+251 9XX XXX XXX", href: "tel:+2519XXXXXXXX" }, // add if you want it on the CV
+  ],
+  experience: [
+    {
+      org: "Freelance / Independent",
+      role: "Full-Stack Developer",
+      period: "2025 – Present",
+      text: "Build and deploy e-commerce sites and web apps for clients: React frontends, REST APIs, databases and VPS hosting. Also volunteer on community tech projects.",
+    },
+    {
+      org: "CDHIS",
+      role: "Software Development Intern",
+      period: "Jun – Sep 2024",
+      text: "Built React frontend components and Django REST API features for a healthcare management system, working with PostgreSQL in a team.",
+    },
+  ],
+  projects: [
+    {
+      title: "Ethiopian Research Analytics Platform",
+      year: "2025 –",
+      text: "Platform for exploring Ethiopian universities, researchers, publications and research performance, using OpenAlex data.",
+      tags: ["Django", "React", "PostgreSQL", "Docker"],
+    },
+    {
+      title: "Misgie LCD Store",
+      year: "2026",
+      text: "E-commerce platform for phone LCD suppliers and customers: catalog, cart, orders and inventory management.",
+      tags: ["Node.js", "Express", "MongoDB", "TypeScript"],
+    },
+    {
+      title: "Mulie Shoes",
+      year: "2025",
+      text: "Responsive shoe store with product browsing and a smooth shopping experience.",
+      tags: ["React", "TypeScript", "Tailwind"],
+    },
+    {
+      title: "Task Management System",
+      year: "2025",
+      text: "Web app for organizing tasks and tracking work progress.",
+      tags: ["React", "JavaScript", "Tailwind"],
+    },
+  ],
+  services: ["Web applications", "E-commerce", "REST APIs & backend", "VPS deployment"],
+  skills: ["React", "TypeScript", "JavaScript", "Python", "Django", "Node.js", "Express", "MongoDB", "PostgreSQL", "Docker", "Git", "Linux", "REST APIs"],
+  education: ["BSc, Computer Science · Haramaya University", "2022 – 2025"],
+  languages: [
+    { k: "English", v: "Working Proficiency" },
+    { k: "Amharic", v: "Native" },
+  ],
+  elsewhere: [
+    { k: "Store", v: "msglcd.com", href: "https://msglcd.com" },
+    { k: "Shoes", v: "mulie-shoes.vercel.app", href: "https://mulie-shoes.vercel.app/" },
+    { k: "Tasks", v: "task-management-seven-red.vercel.app", href: "https://task-management-seven-red.vercel.app/" },
+  ],
+};
+
+
+export const github = { user: "me-1219" };
+
+export const links = [
+  { label: "GitHub", href: "https://github.com/me-1219" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/" },
+  { label: "Portfolio", href: "https://mebit-portfolio.vercel.app" },
+  { label: "Email", href: `mailto:${profile.email}` },
+];
