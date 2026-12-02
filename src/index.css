@@ -536,3 +536,87 @@ a.cval:hover { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   .lamp-svg.run, .lamp-svg.run .string, .lamp-svg.run .bead, .lamp.hint .ring { animation: none; }
 }
+
+
+/* ===== mobile polish ===== */
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+a, button { touch-action: manipulation; }
+.field input, .field textarea { font-size: 16px; } /* stops iOS zooming into the form */
+
+/* touch screens: no sticky hover effects, no tooltips */
+@media (hover: none) {
+  .dock [data-tip]::after, .snd::after { display: none; }
+  .dock a:hover, .dock button:hover, .pill:hover, .react:hover,
+  a.card:hover, .repo:hover, .snd:hover, .cvbtn:hover .cvbtn-circle { transform: none; }
+  .lamp:hover .lamp-svg { transform: none; }
+  .list a:hover, .rows li:hover { padding-left: 0; }
+}
+
+@media (max-width: 640px) {
+  /* layout */
+  main { padding: 0 18px; }
+  main > section { padding-top: 52px; }
+
+  /* controls: smaller, tucked into the corners */
+  .snd { top: calc(12px + env(safe-area-inset-top, 0px)); left: 12px; width: 42px; height: 42px; }
+  .lamp { right: 10px; padding: 0 8px 10px; }
+  .lamp-svg { width: 58px; height: 96px; }
+
+  /* hero */
+  .hero { padding-top: 92px; display: flex; flex-direction: column; align-items: flex-start; }
+  .avatar { width: 104px; height: 104px; font-size: 2rem; }
+  .hero h1 { margin-top: 18px; }
+  .bio { font-size: 1.05rem; }
+  .btns { width: 100%; }
+  .btns .pill { flex: 1; text-align: center; padding: 14px 18px; }
+
+  /* CV button becomes a compact pill under the hero buttons */
+  .cvbtn {
+    order: 9; position: static; margin: 22px 0 0;
+    flex-direction: row; align-items: center; gap: 10px;
+    padding: 6px 18px 6px 6px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--card); color: var(--fg);
+  }
+  .cvbtn-circle { width: 36px; height: 36px; border: 0; box-shadow: none; background: color-mix(in srgb, var(--fg) 8%, transparent); }
+  .cvbtn svg { width: 18px; height: 18px; }
+  .cvbtn-label { font-size: 0.85rem; letter-spacing: 0; }
+
+  /* dock: always fits the screen, bigger tap targets */
+  .dock { width: calc(100vw - 20px); max-width: 440px; justify-content: space-between; gap: 0; padding: 5px; }
+  .dock a, .dock button { flex: 1; width: auto; max-width: 52px; height: 44px; }
+  .dock .sep { flex: none; margin: 0 2px; }
+  .dock .mono { width: 32px; height: 32px; }
+
+  /* github card */
+  .gh-card { padding: 16px; border-radius: 16px; }
+  .gh-top { flex-wrap: wrap; }
+  .gh-follow { width: 100%; margin-left: 0; justify-content: center; }
+
+  /* contact page rows */
+  .channels li { flex-wrap: wrap; gap: 2px 12px; padding: 16px 0; }
+  .ckey { width: 100%; font-size: 0.85rem; }
+  .cval { flex: 1 1 auto; }
+
+  /* inner pages */
+  .about { padding-top: 84px; }
+
+  /* CV drawer: full screen, readable paper, sticky buttons */
+  .drawer { width: 100vw; padding: calc(20px + env(safe-area-inset-top, 0px)) 16px 0; }
+  .drawer > h2 { padding-right: 60px; margin-bottom: 18px; font-size: 1.6rem; }
+  .drawer-close { width: 46px; height: 46px; right: 14px; top: calc(14px + env(safe-area-inset-top, 0px)); }
+  .sheet { width: 100%; }
+  .drawer-page { width: 100%; min-width: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .drawer-page .paper { min-width: 580px; }   /* text stays readable, swipe sideways */
+  .drawer-actions {
+    position: sticky; bottom: 0; margin: 18px -16px 0;
+    padding: 14px 16px calc(14px + env(safe-area-inset-bottom, 0px));
+    background: color-mix(in srgb, var(--drawer-bg, var(--bg)) 90%, transparent);
+    backdrop-filter: blur(12px); border-top: 1px solid var(--line);
+  }
+  .drawer-actions .pill { flex: 1; justify-content: center; padding: 14px 16px; }
+}
+
+/* very small phones: drop the Experience icon from the dock (it is still on the home page) */
+@media (max-width: 480px) {
+  .dock a[href="/experience"] { display: none; }
+}
