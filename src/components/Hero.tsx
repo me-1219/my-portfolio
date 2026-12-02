@@ -1,6 +1,6 @@
 import { profile } from "../data";
 import CvButton from "./CvButton";
-
+import { MapPin } from "lucide-react";
 type Props = { onCv: () => void };
 
 export default function Hero({ onCv }: Props) {
@@ -27,14 +27,16 @@ export default function Hero({ onCv }: Props) {
       <p className="role">{profile.role}</p>
       <p className="bio">{profile.bio}</p>
       <p className="meta">
-        <span>📍 {profile.location}</span>
-    <span>🔗
-   </span>
-  <a
-    href={profile.href}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="ulink"
+        <span>
+          <MapPin size={16} />
+          {profile.location}
+        </span>
+        <span>🔗</span>
+        <a
+          href={profile.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="ulink"
   >
     {profile.site}
   </a>      </p>

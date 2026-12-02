@@ -30,7 +30,7 @@ export const profile = {
   role: "Full Stack Developer · Web & Mobile Apps",
   bio: "I build websites and mobile apps, and deploy them on VPS servers.",
   location: "Addis Ababa, Ethiopia",
-  site: "mebit-portfolio.vercel.app",
+  site: "my-portfolio",
   href: "https://mebit-portfolio.vercel.app",
   email: "melakmebit75@gmail.com",
 };
@@ -120,7 +120,7 @@ export const services = [
   { title: "VPS deployment", text: "Server setup, deployment and ongoing maintenance." },
 ];
 
-export const tools = ["React", "TypeScript", "Tailwind", "Node.js", "Django", "Python", "PostgreSQL", "MongoDB"];
+export const tools = ["React", "TypeScript", "Tailwind", "Node.js","Express.js", "Django", "Python", "PostgreSQL", "MongoDB"];
 
 /* ---------- projects (home preview + projects page) ---------- */
 export const projects: Project[] = [
