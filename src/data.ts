@@ -166,7 +166,7 @@ export const cv = {
   alias: "",
   tagline: "Open to freelance and full-time roles · Addis Ababa",
   summary:
-    "Full-stack developer (BSc Computer Science) building e-commerce platforms and web apps with React, Node.js and Django, and deploying them on my own VPS servers. Experience across client work, a healthcare-software internship and independent products.",
+    " Full-Stack Software Developer building modern web applications and digital solutions. Experienced in frontend and backend development, API integration, database management, and deploying applications to production. My experience includes client projects, a healthcare software internship, and independently developed products.",
   contact: [
     { k: "Email", v: "melakmebit75@gmail.com", href: "mailto:melakmebit75@gmail.com" },
     { k: "Web", v: "mebit-portfolio.vercel.app", href: "https://mebit-portfolio.vercel.app/" },
@@ -177,10 +177,10 @@ export const cv = {
   ],
   experience: [
     {
-      org: "Freelance / Independent",
-      role: "Full-Stack Developer",
+      org: "Freelance / Independent Projects",
+      role: "Full-Stack Software Developer",
       period: "2025 – Present",
-      text: "Build and deploy e-commerce sites and web apps for clients: React frontends, REST APIs, databases and VPS hosting. Also volunteer on community tech projects.",
+      text: "Develop and deploy web applications and e-commerce platforms for clients and independent projects. Work across frontend development, backend APIs and database integration. Also contribute to community technology projects."
     },
     {
       org: "CDHIS",

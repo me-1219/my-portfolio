@@ -38,23 +38,25 @@ export default function AboutPage() {
 
       <div className="prose">
         <p>
-          I'm <b>{profile.name}</b>, a full-stack software developer.
-          I enjoy building practical software solutions and exploring
-          new technologies.
+          I'm <b>{profile.name}</b>, a Full-Stack Software Developer
+          with a background in Computer Science. I'm passionate
+          about building practical web applications and digital
+          solutions that solve real-world problems.
         </p>
 
         <p>
-          I develop responsive websites, e-commerce platforms,
-          and full-stack applications using React, JavaScript,
-          Python, Django, Node.js, and modern database technologies.
-          I also have experience with REST APIs, deploying VPS servers,
-          and maintaining web applications.
+          My work covers frontend and backend development,
+          API integration, database management, and application
+          deployment. I enjoy turning ideas into functional,
+          user-friendly products.
         </p>
 
         <p>
-          Through freelance client projects, independent development,
-          and volunteer technology work, I continue to gain
-          real-world experience and improve my skills.
+          My experience includes freelance client projects,
+          a healthcare software development internship,
+          independent products, and community technology projects.
+          I'm always learning, improving, and exploring new ways
+          to build better software.
         </p>
 
         <p>
