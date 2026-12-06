@@ -28,7 +28,7 @@ export const profile = {
   initials: "MM",
   photo: "/mebit.jpg", // file must be in /public. Set to "" to show initials instead.
   role: "Full Stack Developer · Web & Mobile Apps",
-  bio: "I build websites and mobile apps, and deploy them on VPS servers.",
+  bio: "I develop modern web and mobile applications, build reliable backend systems, and deploy them to production.",
   location: "Addis Ababa, Ethiopia",
   site: "my-portfolio",
   href: "https://mebit-portfolio.vercel.app",
@@ -113,19 +113,18 @@ export const experience: Experience[] = [
 
 /* ---------- home page ---------- */
 export const services = [
-  { title: "Websites", text: "Fast, responsive sites and stores, from design to launch." },
-  { title: "E-commerce", text: "Product catalogs, carts, orders and inventory." },
-  { title: "Backend & APIs", text: "REST APIs and databases with Node.js and Django." },
-  { title: "Mobile apps", text: "Android and iOS apps for real users." },
-  { title: "VPS deployment", text: "Server setup, deployment and ongoing maintenance." },
+  { title: "Web Development", text: "Modern, responsive websites and web applications tailored to business needs."},
+  { title: "Backend & API Development", text: "Secure REST APIs, backend systems, and database integration."},
+  { title: "Mobile App Development", text: "User-friendly mobile applications for Android and iOS."},
+  { title: "Server & Deployment", text: "Linux server setup, cPanel hosting, deployment, and maintenance."},
 ];
 
-export const tools = ["React", "TypeScript", "Tailwind", "Node.js","Express.js", "Django", "Python", "PostgreSQL", "MongoDB"];
+export const tools = ["React", "TypeScript", "Tailwind","React Native", "Node.js","Express.js", "Django", "Python", "PostgreSQL", "MongoDB"];
 
 /* ---------- projects (home preview + projects page) ---------- */
 export const projects: Project[] = [
   {
-    title: "Ethiopian Research Analytics Platform",
+    title: "Publication Analytics Platform - ongoing project",
     year: "2026",
     role: "Full stack",
     description:
@@ -138,16 +137,16 @@ export const projects: Project[] = [
     year: "2026",
     role: "Full stack",
     description:
-      "An e-commerce platform for phone LCD suppliers and customers, featuring product catalogs, shopping carts, orders, and inventory management.",
+      "An e-commerce platform for phone accessory(LCD) suppliers and customers, featuring product catalogs, shopping carts, orders, and inventory management.",
     tags: ["Node.js", "Express.js", "MongoDB", "E-commerce"],
     live: "https://msglcd.com",
   },
   {
     title: "Mulie Shoes",
     year: "2025",
-    role: "Frontend",
+    role: "UI/UX Design & Frontend Development",
     description:
-      "A responsive shoe e-commerce website designed to showcase footwear products and provide a smooth shopping experience.",
+      "Designed and developed a responsive shoe e-commerce interface with a focus on clean visuals, intuitive navigation, and a smooth user experience.",
     tags: ["React", "TypeScript", "Tailwind CSS"],
     live: "https://mulie-shoes.vercel.app/",
   },
