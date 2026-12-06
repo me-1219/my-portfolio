@@ -215,7 +215,7 @@ export const cv = {
       tags: ["React", "JavaScript", "Tailwind"],
     },
   ],
-  services: ["Web applications", "E-commerce", "REST APIs & backend", "VPS deployment"],
+  services: ["Web applications", "Backend & API Development", "Mobile App Development", "Server & Deployment"],
   skills: ["React", "TypeScript", "JavaScript", "Python", "Django", "Node.js", "Express", "MongoDB", "PostgreSQL", "Docker", "Git", "Linux", "REST APIs"],
   education: ["BSc, Computer Science · Haramaya University", "2022 – 2025"],
   languages: [
