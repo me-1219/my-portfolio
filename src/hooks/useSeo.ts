@@ -6,10 +6,10 @@ const base = profile.href.replace(/\/$/, "");
 
 const meta: Record<Page, { title: string; desc: string; path: string }> = {
   home: {
-    title: `${profile.name} – Full Stack Developer | Web, E-commerce & VPS Deployment`,
-    desc: "Full-stack developer in Addis Ababa building e-commerce platforms and web apps with React, Node.js and Django, and deploying them on VPS servers.",
-    path: "/",
-  },
+  title: "Mebit Melak | Full-Stack Software Developer & Web Developer",
+  desc: "Mebit Melak is a Full-Stack Developer building modern web applications, e-commerce platforms, APIs, and backend systems.",
+  path: "/",
+},
   about: {
     title: `About ${profile.name} – Full Stack Developer`,
     desc: "BSc Computer Science graduate from Haramaya University. Freelance full-stack developer working with React, Node.js, Django and PostgreSQL.",
