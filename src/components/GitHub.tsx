@@ -1,13 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { github } from "../data";
+import { github, githubRepos } from "../data";
 
 type Day = { date: string; count: number; level: 0 | 1 | 2 | 3 | 4 };
-type Repo = {
-  id: number; name: string; html_url: string; description: string | null;
-  language: string | null; stargazers_count: number; forks_count: number;
-  pushed_at: string; fork: boolean;
-};
-type User = { public_repos: number; followers: number; html_url: string };
+type User = { public_repos: number; followers: number };
 type Contrib = { total: { lastYear: number }; contributions: Day[] };
 
 const LANG: Record<string, string> = {
@@ -26,14 +21,6 @@ async function cached<T>(key: string, url: string): Promise<T> {
   const data = (await res.json()) as T;
   try { sessionStorage.setItem(key, JSON.stringify(data)); } catch { /* ignore */ }
   return data;
-}
-
-function ago(iso: string) {
-  const days = Math.floor((Date.now() - new Date(iso).getTime()) / 86_400_000);
-  if (days < 1) return "today";
-  if (days < 31) return `${days} day${days > 1 ? "s" : ""} ago`;
-  const m = Math.floor(days / 30);
-  return m < 12 ? `${m} mo ago` : `${Math.floor(days / 365)} yr ago`;
 }
 
 function stats(days: Day[]) {
@@ -73,7 +60,6 @@ const Mark = () => (
 export default function GitHub() {
   const u = github.user;
   const [user, setUser] = useState<User | null>(null);
-  const [repos, setRepos] = useState<Repo[] | null>(null);
   const [contrib, setContrib] = useState<Contrib | null>(null);
   const [failed, setFailed] = useState(false);
   const heat = useRef<HTMLDivElement>(null);
@@ -82,14 +68,12 @@ export default function GitHub() {
     let alive = true;
     Promise.allSettled([
       cached<User>(`gh-user-${u}`, `https://api.github.com/users/${u}`),
-      cached<Repo[]>(`gh-repos-${u}`, `https://api.github.com/users/${u}/repos?sort=pushed&per_page=30`),
       cached<Contrib>(`gh-contrib-${u}`, `https://github-contributions-api.jogruber.de/v4/${u}?y=last`),
-    ]).then(([a, b, c]) => {
+    ]).then(([a, b]) => {
       if (!alive) return;
       if (a.status === "fulfilled") setUser(a.value);
-      if (b.status === "fulfilled") setRepos(b.value.filter((r) => !r.fork).slice(0, 6));
-      if (c.status === "fulfilled") setContrib(c.value);
-      if (a.status === "rejected" && b.status === "rejected" && c.status === "rejected") setFailed(true);
+      if (b.status === "fulfilled") setContrib(b.value);
+      else setFailed(true);
     });
     return () => { alive = false; };
   }, [u]);
@@ -116,13 +100,13 @@ export default function GitHub() {
   return (
     <section id="github">
       <div className="gh-head">
-        <p className="label plain">GitHub</p>
+        <h2 className="label plain">GitHub</h2>
         <a href={`https://github.com/${u}`} target="_blank" rel="noopener noreferrer">@{u} ↗</a>
       </div>
 
       {failed && (
         <p className="lead">
-          GitHub data could not be loaded right now.{" "}
+          The contribution graph could not be loaded right now.{" "}
           <a className="ulink" href={`https://github.com/${u}`} target="_blank" rel="noopener noreferrer">Open my profile</a>
         </p>
       )}
@@ -179,24 +163,20 @@ export default function GitHub() {
         </div>
       </div>
 
-      {repos && repos.length > 0 && (
-        <div className="repos">
-          {repos.map((r) => (
-            <a key={r.id} className="repo" href={r.html_url} target="_blank" rel="noopener noreferrer">
-              <h3>{r.name}</h3>
-              <p>{r.description ?? "No description yet."}</p>
-              <div className="repo-meta">
-                {r.language && (
-                  <span><i className="ldot" style={{ background: LANG[r.language] ?? "#8b8b94" }} />{r.language}</span>
-                )}
-                <span>☆ {r.stargazers_count}</span>
-                {r.forks_count > 0 && <span>⑂ {r.forks_count}</span>}
-                <span>Updated {ago(r.pushed_at)}</span>
-              </div>
-            </a>
-          ))}
-        </div>
-      )}
+      <div className="repos">
+        {githubRepos.map((r) => (
+          <a key={r.name} className="repo" href={r.url} target="_blank" rel="noopener noreferrer">
+            <h3>{r.name}</h3>
+            <p>{r.description}</p>
+            <div className="repo-meta">
+              {r.language && (
+                <span><i className="ldot" style={{ background: LANG[r.language] ?? "#8b8b94" }} />{r.language}</span>
+              )}
+              <span>View on GitHub ↗</span>
+            </div>
+          </a>
+        ))}
+      </div>
     </section>
   );
 }

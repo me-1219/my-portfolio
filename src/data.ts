@@ -232,6 +232,52 @@ export const cv = {
 
 export const github = { user: "me-1219" };
 
+export type RepoCard = {
+  name: string;
+  url: string;
+  description: string;
+  language?: string;
+};
+
+export const githubRepos: RepoCard[] = [
+  {
+    name: "Phone-lcd-store",
+    url: "https://github.com/me-1219/Phone-lcd-store",
+    description: "Full-stack phone LCD and accessories e-commerce platform with a React frontend and Express.js, MongoDB backend, featuring product management, categories, cart, wishlist, orders, reviews, authentication, and admin dashboard.",
+    language: "JavaScript",
+  },
+  {
+    name: "shoe-ecommerce-platform",
+    url: "https://github.com/me-1219/shoe-ecommerce-platform",
+    description: "Responsive shoe-shopping web app with customer and admin panels, product browsing, cart, checkout and order management.",
+    language: "TypeScript",
+  },
+  {
+    name: "hotel-management-system",
+    url: "https://github.com/me-1219/hotel-management-system",
+    description: "Hotel management system for rooms, bookings, guests and billing.",
+    language: "JavaScript",
+  },
+  {
+    name: "healthaid-MobileApp-ui",
+    url: "https://github.com/me-1219/healthaid-MobileApp-ui",
+    description: "React Native UI for a pregnancy and maternal health companion app, built with Expo and mock data.",
+    language: "TypeScript",
+  },
+  {
+    name: "mern-auth-system",
+    url: "https://github.com/me-1219/mern-auth-system",
+    description: "MERN authentication app with email verification, Google sign-in, protected routes and password recovery.",
+    language: "JavaScript",
+  },
+  {
+    name: "my-portfolio",
+    url: "https://github.com/me-1219/my-portfolio",
+    description: "This portfolio website, built with React, TypeScript and Vite.",
+    language: "TypeScript",
+  },
+];
+
 export const links = [
   { label: "GitHub", href: "https://github.com/me-1219" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/" },
