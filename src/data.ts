@@ -169,6 +169,7 @@ export const cv = {
     " Full-Stack Software Developer building modern web applications and digital solutions. Experienced in frontend and backend development, API integration, database management, and deploying applications to production. My experience includes client projects, a healthcare software internship, and independently developed products.",
   contact: [
     { k: "Email", v: "melakmebit75@gmail.com", href: "mailto:melakmebit75@gmail.com" },
+    { k: "Phone", v: "+251 97 392 1904", href: "tel:+251973921904" },
     { k: "Web", v: "mebit-portfolio.vercel.app", href: "https://mebit-portfolio.vercel.app/" },
     { k: "GitHub", v: "github.com/me-1219", href: "https://github.com/me-1219/" },
     { k: "LinkedIn", v: "linkedin.com/in/mebit-melak", href: "https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/" },
