@@ -12,7 +12,7 @@ const Icon = ({ children }: { children: ReactNode }) => (
 const items: { id: Page; label: string; href: string; icon: ReactNode }[] = [
   { id: "home", label: "Home", href: "/", icon: null },
   { id: "about", label: "About", href: "/about", icon: <><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></> },
-  { id: "experience", label: "Experience", href: "/experience", icon: <><rect x="3" y="7" width="18" height="13" rx="3" /><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" /></> 
+  { id: "experience", label: "Experience", href: "/experience", icon: <><rect x="3" y="7" width="18" height="13" rx="3" /><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" /></> },
   { id: "projects", label: "Projects", href: "/projects", icon: <><rect x="3" y="3" width="7" height="7" rx="2" /><rect x="14" y="3" width="7" height="7" rx="2" /><rect x="3" y="14" width="7" height="7" rx="2" /><rect x="14" y="14" width="7" height="7" rx="2" /></> },
   { id: "contact", label: "Contact", href: "/contact", icon: <><rect x="3" y="5" width="18" height="14" rx="3" /><path d="m3 8 9 6 9-6" /></> },
 ];
