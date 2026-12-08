@@ -61,15 +61,15 @@ export default function AboutPage() {
 
         <p>
           Some of my projects include{" "}
-          <a className="ulink" href="#work">
-            Ethiopian Research Analytics Platform
+          <a className="ulink" href="/projects">
+             Publication Analytics Platform
           </a>
           ,{" "}
-          <a className="ulink" href="#work">
+          <a className="ulink" href="/projects">
             Misgie LCD Store
           </a>
           , and{" "}
-          <a className="ulink" href="#work">
+          <a className="ulink" href="/projects">
             Mulie Shoes
           </a>
           .
