@@ -48,7 +48,7 @@ export default function ExperiencePage({ onCv }: Props) {
 
       <div className="btns xp-cta">
         <button className="pill main" onClick={onCv}>View résumé</button>
-        <a className="pill" href="#contact">Work with me</a>
+        <a className="pill" href="/projects">Work with me</a>
       </div>
     </main>
   );

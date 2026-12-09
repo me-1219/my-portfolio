@@ -620,3 +620,43 @@ a, button { touch-action: manipulation; }
 @media (max-width: 480px) {
   .dock a[href="/experience"] { display: none; }
 }
+
+
+/* ===== signature intro ===== */
+.intro {
+  position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; justify-items: center;
+  gap: 8px; padding: 24px; background: var(--bg); cursor: pointer;
+  transition: opacity 0.7s ease, transform 0.7s ease, visibility 0s 0.7s;
+}
+.intro.leave { opacity: 0; visibility: hidden; transform: scale(1.03); pointer-events: none; }
+
+.sig { width: min(92vw, 780px); height: auto; overflow: visible; }
+.sig text {
+  font-family: "Mrs Saint Delafield", "Segoe Script", "Brush Script MT", cursive;
+  font-size: 180px; fill: transparent; stroke: var(--fg); stroke-width: 1.4;
+  stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 3000; stroke-dashoffset: 3000;
+}
+.sig .swash {
+  fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round;
+  stroke-dasharray: 1; stroke-dashoffset: 1;
+}
+.sig-sub { margin: 0; opacity: 0; color: var(--mut); font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; }
+.sig-skip {
+  position: fixed; left: 0; right: 0; bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  text-align: center; opacity: 0; color: var(--mut); font-size: 0.75rem;
+}
+
+/* animations start only after the font is ready, and keep running while it fades out */
+.intro:is(.write, .leave) .sig text {
+  animation: sig-draw 2.3s cubic-bezier(0.45, 0, 0.25, 1) forwards,
+             sig-wipe 2.3s linear forwards,
+             sig-fill 0.9s ease 1.9s forwards;
+}
+.intro:is(.write, .leave) .sig .swash { animation: sig-draw 0.9s ease 2.1s forwards; }
+.intro:is(.write, .leave) .sig-sub { animation: sig-up 0.7s ease 2.7s forwards; }
+.intro:is(.write, .leave) .sig-skip { animation: sig-up 0.6s ease 1s forwards; }
+
+@keyframes sig-draw { to { stroke-dashoffset: 0; } }
+@keyframes sig-wipe { from { clip-path: inset(-20% 100% -20% -5%); } to { clip-path: inset(-20% -5% -20% -5%); } }
+@keyframes sig-fill { to { fill: var(--fg); stroke-width: 0.6; } }
+@keyframes sig-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 0.85; transform: none; } }

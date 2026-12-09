@@ -10,6 +10,7 @@ import Experience from "./components/Experience";
 import ExperiencePage from "./components/ExperiencePage";
 import GitHub from "./components/GitHub";
 import Hero from "./components/Hero";
+import Intro from "./components/Intro";
 import Lamp from "./components/Lamp";
 import ProjectsPage from "./components/ProjectsPage";
 import SoundButton from "./components/SoundButton";
@@ -48,6 +49,7 @@ export default function App() {
 
   return (
     <>
+      <Intro />
       <SoundButton enabled={sound.enabled} onToggle={sound.toggle} />
       <Lamp theme={theme} onToggle={onTheme} />
       <CvPeek onOpen={openCv} />
