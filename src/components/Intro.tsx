@@ -1,21 +1,31 @@
 import { useEffect, useState } from "react";
 import { profile } from "../data";
 
-const KEY = "intro-seen";
 const FONT = '"Mrs Saint Delafield"';
-const HOLD_MS = 3800;  // how long the intro stays before it leaves
-const LEAVE_MS = 700;  // fade-out time
+const HOLD_MS = 3800;   // how long the intro stays before it leaves
+const LEAVE_MS = 700;   // fade-out time
+
+// Where it shows: "home" = only the home page, "all" = any page you refresh.
+const SHOW_ON: "home" | "all" = "home";
+
+// 0 = every refresh. Set e.g. 30 to show it at most once per 30 minutes.
+const REPEAT_AFTER_MIN = 0;
+const LAST_KEY = "intro-last";
 
 function shouldShow(): boolean {
-  // Home page only, so deep links from Google go straight to the content.
-  if (window.location.pathname.replace(/\/+$/, "") !== "") return false;
   // Add ?intro to the address to force it (handy for testing).
   if (new URLSearchParams(window.location.search).has("intro")) return true;
+
+  if (SHOW_ON === "home" && window.location.pathname.replace(/\/+$/, "") !== "") return false;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
-  try {
-    if (sessionStorage.getItem(KEY)) return false;
-  } catch {
-    /* storage unavailable */
+
+  if (REPEAT_AFTER_MIN > 0) {
+    try {
+      const last = Number(localStorage.getItem(LAST_KEY) ?? 0);
+      if (Date.now() - last < REPEAT_AFTER_MIN * 60_000) return false;
+    } catch {
+      /* storage unavailable, so just show it */
+    }
   }
   return true;
 }
@@ -55,13 +65,15 @@ export default function Intro() {
     };
   }, [phase]);
 
-  // 3. Fade out, remember it was seen, then remove it.
+  // 3. Fade out, then remove it.
   useEffect(() => {
     if (phase !== "leave") return;
-    try {
-      sessionStorage.setItem(KEY, "1");
-    } catch {
-      /* ignore */
+    if (REPEAT_AFTER_MIN > 0) {
+      try {
+        localStorage.setItem(LAST_KEY, String(Date.now()));
+      } catch {
+        /* ignore */
+      }
     }
     const t = window.setTimeout(() => setPhase("done"), LEAVE_MS);
     return () => window.clearTimeout(t);
