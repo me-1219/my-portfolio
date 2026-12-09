@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { profile } from "../data";
 
-const FONT = '"Mrs Saint Delafield"';
+const FONT = '"Sacramento"';
 const HOLD_MS = 3800;   // how long the intro stays before it leaves
 const LEAVE_MS = 700;   // fade-out time
 
