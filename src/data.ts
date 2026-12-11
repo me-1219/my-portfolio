@@ -192,7 +192,7 @@ export const cv = {
   ],
   projects: [
     {
-      title: "Ethiopian Research Analytics Platform",
+      title: "Publication Analytics Platform",
       year: "2025 –",
       text: "Platform for exploring Ethiopian universities, researchers, publications and research performance, using OpenAlex data.",
       tags: ["Django", "React", "PostgreSQL", "Docker"],
