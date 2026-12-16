@@ -1,6 +1,8 @@
 // Edit this file to make the portfolio yours.
 
 /* ---------- types ---------- */
+export type ProjectImage = { src: string; alt: string };
+
 export type Project = {
   title: string;
   year: string;
@@ -9,6 +11,9 @@ export type Project = {
   tags: string[];
   live?: string;
   code?: string;
+  featured?: boolean;
+  highlights?: string[];
+  images?: ProjectImage[];
 };
 
 export type Experience = {
@@ -124,31 +129,55 @@ export const tools = ["React", "TypeScript", "Tailwind","React Native", "Node.js
 /* ---------- projects (home preview + projects page) ---------- */
 export const projects: Project[] = [
   {
-    title: "Publication Analytics Platform - ongoing project",
-    year: "2026",
-    role: "Full stack",
-    description:
-      "A research analytics platform providing insights into Ethiopian universities, researchers, academic publications, and institutional research performance.",
-    tags: ["Python", "Django REST", "React", "PostgreSQL", "OpenAlex"],
-    live: "http://81.208.170.152",
-  },
-  {
     title: "Misgie LCD Store",
     year: "2026",
     role: "Full stack",
+    featured: true,
     description:
-      "An e-commerce platform for phone accessory(LCD) suppliers and customers, featuring product catalogs, shopping carts, orders, and inventory management.",
+      "An e-commerce platform for phone LCD suppliers and customers, featuring product catalogs, shopping carts, orders, and inventory management.",
+    highlights: [
+      "Product catalog and shopping cart",
+      "Order and inventory management",
+      "Built for LCD suppliers and their customers",
+    ],
     tags: ["Node.js", "Express.js", "MongoDB", "E-commerce"],
     live: "https://msglcd.com",
+    images: [
+      { src: "/projects/misgie-lcd-store/1.webp", alt: "Misgie LCD Store home page" },
+      { src: "/projects/misgie-lcd-store/2.webp", alt: "Misgie LCD Store product catalog" },
+      { src: "/projects/misgie-lcd-store/3.webp", alt: "Misgie LCD Store shopping cart" },
+    ],
+  },
+  {
+    title: "Ethiopian Research Analytics Platform",
+    year: "2026",
+    role: "Full stack",
+    featured: true,
+    description:
+      "A research analytics platform providing insights into Ethiopian universities, researchers, academic publications, and institutional research performance.",
+    highlights: [
+      "Insights on universities, researchers and publications",
+      "Institutional research performance",
+      "Built with Django REST, React and PostgreSQL, using OpenAlex data",
+    ],
+    tags: ["Python", "Django REST", "React", "PostgreSQL", "OpenAlex"],
+    live: "http://81.208.170.152",
+    images: [
+      { src: "/projects/research-platform/1.webp", alt: "Ethiopian Research Analytics Platform dashboard" },
+    ],
   },
   {
     title: "Mulie Shoes",
     year: "2025",
-    role: "UI/UX Design & Frontend Development",
+    role: "Frontend",
     description:
-      "Designed and developed a responsive shoe e-commerce interface with a focus on clean visuals, intuitive navigation, and a smooth user experience.",
+      "A responsive shoe e-commerce website designed to showcase footwear products and provide a smooth shopping experience.",
     tags: ["React", "TypeScript", "Tailwind CSS"],
     live: "https://mulie-shoes.vercel.app/",
+    images: [
+      { src: "/projects/mulie-shoes/1.webp", alt: "Mulie Shoes home page" },
+      { src: "/projects/mulie-shoes/2.webp", alt: "Mulie Shoes product list" },
+    ],
   },
   {
     title: "Task Management System",
@@ -158,6 +187,9 @@ export const projects: Project[] = [
       "A web application for organizing tasks, managing activities, and tracking work progress.",
     tags: ["React", "JavaScript", "Tailwind CSS"],
     live: "https://task-management-seven-red.vercel.app/",
+    images: [
+      { src: "/projects/task-manager/1.webp", alt: "Task Management System board" },
+    ],
   },
 ];
 
