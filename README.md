@@ -1,6 +1,6 @@
 # Mebit Melak | Portfolio
  
-Personal portfolio of **Mebit Melak**, a full-stack software developer based in Addis Ababa, Ethiopia. It presents my projects, experience and résumé, with a few playful details: a pull-string lamp that switches between dark and light mode, a signature intro, and a résumé drawer.
+Personal portfolio of **Mebit Melak**, a full-stack software developer. It presents my projects, experience and résumé, with a few playful details: a pull-string lamp that switches between dark and light mode, a signature intro, and a résumé drawer.
  
 **Live site:** [mebit-portfolio.vercel.app](https://mebit-portfolio.vercel.app)
  
