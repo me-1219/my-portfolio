@@ -31,7 +31,13 @@ export default function Dock({ page, theme, onTheme, onCv }: Props) {
           aria-current={page === id ? "page" : undefined}
           className={page === id ? "on" : ""}
         >
-          {icon ? <Icon>{icon}</Icon> : <span className="mono">{profile.initials}</span>}
+          {id === "home" ? (
+            <img className="home-icon" src="/apple-touch-icon.png" alt="" />
+          ) : icon ? (
+            <Icon>{icon}</Icon>
+          ) : (
+            <span className="mono">{profile.initials}</span>
+          )}
         </a>
       ))}
       <span className="sep" aria-hidden="true" />

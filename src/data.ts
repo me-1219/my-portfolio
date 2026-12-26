@@ -317,3 +317,32 @@ export const links = [
   { label: "Portfolio", href: "https://mebit-portfolio.vercel.app" },
   { label: "Email", href: `mailto:${profile.email}` },
 ];
+
+
+export const hero: {
+  photo: string;
+  photoHover: string;
+  photoStyle: "cutout";
+  tagline: string;
+  bio: string[];
+  links: { label: string; href: string; icon: string }[];
+} = {
+  photo:"/me-1.webp",
+  photoHover: "/me-2.webp",             // later: "/me-2.webp"
+  photoStyle: "cutout",         // later: "cutout" for transparent photos
+  tagline: "Full-Stack Developer | Web & Mobile Apps",
+  bio: [
+    "Hello! I'm Mebit, a Full-Stack Software Developer building modern web applications and digital solutions. Experienced in frontend and backend development, API integration, database management, and deploying applications to production.",
+  ],
+  links: [
+    { label: "GitHub", href: "https://github.com/me-1219", icon: "github" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/mebit-melak-gashaye-31b2b1379/", icon: "linkedin" },
+    { label: "Email", href: "mailto:melakmebit75@gmail.com", icon: "mail" },
+    { label: "Telegram", href: "https://t.me/mebtu_19", icon: "telegram" },
+     { label: "Phone", href: "tel:+251973921904", icon: "phone" },
+     {label: "WhatsApp", href: "https://wa.me/251973921904", icon: "whatsapp"},
+    // { label: "Location", href: "https://goo.gl/maps/1x7v6g9Z5yQ2", icon: "location" },
+   // { label: "Instagram", href: "https://instagram.com/your_name", icon: "instagram" },
+    // { label: "YouTube", href: "https://youtube.com/@your_channel", icon: "youtube" },
+  ],
+};
