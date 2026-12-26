@@ -64,7 +64,7 @@ export default function App() {
         <ContactPage />
       ) : (
         <main>
-          <Hero onCv={openCv} />
+          <Hero />
           <About />
           <Experience />
           <Work />

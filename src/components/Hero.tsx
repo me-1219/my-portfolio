@@ -18,9 +18,7 @@ const Svg = ({ children }: { children: ReactNode }) => (
   </svg>
 );
 
-type Props = { onCv: () => void };
-
-export default function Hero({ onCv }: Props) {
+export default function Hero() {
   const [alt, setAlt] = useState(false);
   const hasAlt = Boolean(hero.photoHover);
 
