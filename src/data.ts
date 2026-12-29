@@ -31,7 +31,7 @@ export type Experience = {
 export const profile = {
   name: "Mebit Melak",
   initials: "MM",
-  photo: "/mebit.jpg", // file must be in /public. Set to "" to show initials instead.
+  photo: "/me-1.webp", // file must be in /public. Set to "" to show initials instead.
   role: "Full Stack Developer · Web & Mobile Apps",
   bio: "I develop modern web and mobile applications, build reliable backend systems, and deploy them to production.",
   location: "Addis Ababa, Ethiopia",
