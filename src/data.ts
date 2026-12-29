@@ -149,7 +149,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "Ethiopian Research Analytics Platform",
+    title: "Publication Analytics Platform",
     year: "2026",
     role: "Full stack",
     featured: true,
