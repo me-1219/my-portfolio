@@ -31,7 +31,7 @@ export default function AboutPage() {
         )}
 
         <div>
-          <b>{profile.name}</b>
+          <h1>{profile.name}</h1>
           <p>{about.line}</p>
         </div>
       </div>
@@ -79,7 +79,7 @@ export default function AboutPage() {
       <Reactions />
 
       <section className="path">
-        <p className="label">My Journey</p>
+        <h2 className="label">My Journey</h2>
         <ol>
           {about.path.map((item, i) => (
             <li key={item}>

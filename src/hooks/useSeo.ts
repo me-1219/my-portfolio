@@ -1,45 +1,32 @@
 import { useEffect } from "react";
-import { profile } from "../data";
+import { breadcrumbLd, pages, site } from "../seo-meta.mjs";
 import type { Page } from "./usePage";
-
-const base = profile.href.replace(/\/$/, "");
-
-const meta: Record<Page, { title: string; desc: string; path: string }> = {
-  home: {
-  title: "Mebit Melak | Full-Stack Software Developer & Web Developer",
-  desc: "Mebit Melak is a Full-Stack Developer building modern web applications, e-commerce platforms, APIs, and backend systems.",
-  path: "/",
-},
-  about: {
-    title: `About ${profile.name} – Full Stack Developer`,
-    desc: "BSc Computer Science graduate from Haramaya University. Freelance full-stack developer working with React, Node.js, Django and PostgreSQL.",
-    path: "/about",
-  },
-  experience: {
-    title: `Experience – ${profile.name}`,
-    desc: "Freelance full-stack development and a software development internship at CDHIS building healthcare management software.",
-    path: "/experience",
-  },
-  projects: {
-    title: `Projects – ${profile.name}`,
-    desc: "E-commerce stores, a research analytics platform and web apps built with React, Node.js, Django and MongoDB.",
-    path: "/projects",
-  },
-  contact: {
-    title: `Contact – ${profile.name}`,
-    desc: "Get in touch for freelance web development, e-commerce sites and VPS deployment. Based in Addis Ababa, Ethiopia.",
-    path: "/contact",
-  },
-};
 
 function setMeta(selector: string, attr: string, value: string) {
   document.head.querySelector(selector)?.setAttribute(attr, value);
 }
 
+function setBreadcrumb(page: Page) {
+  const id = "breadcrumb-ld";
+  const data = breadcrumbLd(page);
+  let el = document.getElementById(id) as HTMLScriptElement | null;
+  if (!data) {
+    el?.remove();
+    return;
+  }
+  if (!el) {
+    el = document.createElement("script");
+    el.id = id;
+    el.type = "application/ld+json";
+    document.head.appendChild(el);
+  }
+  el.textContent = JSON.stringify(data);
+}
+
 export function useSeo(page: Page) {
   useEffect(() => {
-    const m = meta[page];
-    const url = base + (m.path === "/" ? "/" : m.path);
+    const m = pages[page];
+    const url = site + (m.path === "/" ? "/" : m.path);
     document.title = m.title;
     setMeta('meta[name="description"]', "content", m.desc);
     setMeta('link[rel="canonical"]', "href", url);
@@ -48,5 +35,6 @@ export function useSeo(page: Page) {
     setMeta('meta[property="og:url"]', "content", url);
     setMeta('meta[name="twitter:title"]', "content", m.title);
     setMeta('meta[name="twitter:description"]', "content", m.desc);
+    setBreadcrumb(page);
   }, [page]);
 }

@@ -3,7 +3,7 @@ import { links, profile } from "../data";
 export default function Contact() {
   return (
     <section id="contact">
-      <p className="label plain">Links</p>
+      <h2 className="label plain">Links</h2>
       <div className="linkchips">
         {links.map((l) => (
           <a

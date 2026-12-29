@@ -57,8 +57,10 @@ export default function Hero() {
             <img src="/apple-touch-icon.png" alt="" width={64} height={64} />
           </span>
           <div>
-            <h1>{profile.name}</h1>
-            <p className="mrole">{hero.tagline}</p>
+            <h1>
+              {profile.name}
+              <span className="mrole">{hero.tagline}</span>
+            </h1>
           </div>
         </div>
 

@@ -3,7 +3,7 @@ import { services, tools } from "../data";
 export default function About() {
   return (
     <section id="services">
-      <p className="label plain">What I do</p>
+      <h2 className="label plain">What I do</h2>
       <ul className="rows">
         {services.map((s) => (
           <li key={s.title}>
@@ -13,7 +13,7 @@ export default function About() {
         ))}
       </ul>
 
-      <p className="label plain spaced">Tools</p>
+      <h3 className="label plain spaced">Tools</h3>
       <div className="chips">
         {tools.map((t) => (
           <span key={t}>{t}</span>

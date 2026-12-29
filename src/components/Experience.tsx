@@ -4,7 +4,7 @@ export default function Experience() {
   return (
     <section id="experience">
       <div className="shead">
-        <p>Experience</p>
+        <h2>Experience</h2>
         <a href="/experience">More →</a>
       </div>
       <ul className="list">

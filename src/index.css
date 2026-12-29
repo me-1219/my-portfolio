@@ -291,7 +291,7 @@ a.card:hover { transform: translateY(-4px); }
 .crumbs a:hover { color: var(--fg); }
 .crumbs [aria-current] { color: var(--fg); }
 .who { display: flex; align-items: center; gap: 20px; margin-bottom: 32px; }
-.who b { font-size: 1.05rem; }
+.about .who h1 { margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 0; line-height: 1.2; }
 .who p { margin: 2px 0 0; color: var(--mut); }
 .avatar.sm { width: 82px; height: 82px; font-size: 1.5rem; border-width: 2px; flex: none; }
 .prose p { max-width: 40em; font-size: 1.05rem; margin: 0 0 18px; }
@@ -450,7 +450,7 @@ a.cval:hover { color: var(--accent); }
 
 /* compact home lists: Experience, Projects */
 .shead { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
-.shead p { margin: 0; color: var(--mut); font-size: 0.9rem; font-weight: 500; }
+.shead h2 { margin: 0; color: var(--mut); font-size: 0.9rem; font-weight: 500; letter-spacing: 0; line-height: inherit; }
 .shead a { color: var(--mut); font-size: 0.9rem; transition: color 0.15s; }
 .shead a:hover { color: var(--fg); }
 
@@ -746,6 +746,7 @@ button.pic { cursor: pointer; }
 .logo { flex: none; width: 64px; height: 64px; border: 2px solid var(--fg); border-radius: 18px; overflow: hidden; }
 .logo img { display: block; width: 100%; height: 100%; }
 .me h1 { margin: 0; font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spacing: -0.02em; line-height: 1.1; }
+.me h1 .mrole { display: block; font-weight: 400; letter-spacing: 0; }
 .mrole { margin: 4px 0 0; font-size: clamp(1rem, 2.4vw, 1.25rem); color: color-mix(in srgb, var(--fg) 82%, transparent); }
 .mtext > p { max-width: 38em; margin: 0 0 14px; font-size: 1.05rem; line-height: 1.65; }
 

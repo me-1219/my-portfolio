@@ -4,7 +4,7 @@ export default function Work() {
   return (
     <section id="work">
       <div className="shead">
-        <p>Projects</p>
+        <h2>Projects</h2>
         <a href="/projects">More →</a>
       </div>
       <ul className="list">
